@@ -1,0 +1,7 @@
+.agents/
+.codex-claude-skills-install-*/
+.codex-skill-install-*/
+claude-skills-main.zip
+desktop-preview.png
+mobile-preview.png
+verify-site.cjs
