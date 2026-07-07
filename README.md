@@ -1,21 +1,28 @@
-# R&R Exotic Beauty Website
+# Diamond Nails Website
 
-Premium mobile-first website for R&R Exotic Beauty, a beauty salon at 97 Commissioner St, Johannesburg, 2001.
+Premium mobile-first website for Diamond Nails, a nail salon at 256 Lilian Ngoyi St, Johannesburg CBD.
 
 ## Files
 
-- `index.html` - page content, SEO metadata and BeautySalon schema
-- `style.css` - mobile-first luxury beauty styling
-- `script.js` - mobile menu and scroll reveal animations
-- `assets/` - favicon and any reusable local assets
+- `index.html` - page content, SEO metadata, Open Graph tags and LocalBusiness schema
+- `style.css` - custom visual styling layered over Tailwind CSS
+- `script.js` - mobile menu, gallery lightbox, scroll animations, form validation, cookie notice and quick actions
+- `assets/` - local placeholder images and favicon used by the website
 
 ## Image Notes
 
-The site uses premium CSS placeholder visual areas because no verified R&R Exotic Beauty images were provided. Replace the placeholder hero and service visuals with real salon-owned images when available.
+The current images are royalty-free Unsplash placeholders downloaded into `assets/` so the site can load quickly without depending on remote image requests. Replace them with real Diamond Nails photos when available, especially:
+
+- Hero image
+- Service card images
+- Gallery images
+- Open Graph image
+
+Keep descriptive `alt` text when replacing images.
 
 ## Business Hours
 
-The page uses the provided opening information: "Open, closes 5pm". Confirm live opening hours before publishing if they change.
+The business hours block is intentionally marked as a placeholder. Replace it with confirmed opening times before publishing.
 
 ## Deployment
 
@@ -23,7 +30,7 @@ This is a static website. Upload `index.html`, `style.css`, `script.js` and the 
 
 Before going live:
 
-1. Replace the canonical URL with the final live domain.
-2. Confirm opening hours and pricing before publishing.
-3. Replace placeholder visuals with salon-owned images where possible.
+1. Replace `https://example.com/` with the real domain in the canonical, Open Graph URL and schema.
+2. Add the real business hours.
+3. Replace placeholder images with salon-owned images where possible.
 4. Confirm the phone and WhatsApp number are correct.
